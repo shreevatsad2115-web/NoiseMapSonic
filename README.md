@@ -1,20 +1,18 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# 🚀 NoiseMap — Urban Sound Intelligence Platform
 
-# Run and deploy your AI Studio app
+## 🧠 Overview
+NoiseMap is an AI-powered platform that transforms real-time sound data into actionable urban intelligence.
 
-This contains everything you need to run your app locally.
+It enables both individuals and city planners to understand, predict, and respond to noise pollution.
 
-View your app in AI Studio: https://ai.studio/apps/c7d0c7b4-b8be-4653-b360-8025c0850c81
+---
 
-## Run Locally
+## 🔍 Problem
+Cities track traffic, weather, and pollution — but noise remains largely unmonitored despite its major impact on health and planning.
 
-**Prerequisites:**  Node.js
+---
 
+## 💡 Solution
+NoiseMap crowdsources sound data using device microphones and visualizes it on an interactive map with predictive insights.
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+---
